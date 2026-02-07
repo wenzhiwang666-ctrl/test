@@ -1,0 +1,7 @@
+defaults:
+  classification:
+    primary_metric: accuracy
+    max_iter: 10
+  regression:
+    primary_metric: r2
+    max_iter: 10
